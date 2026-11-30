@@ -186,7 +186,7 @@ importers:
   .:
     devDependencies:
       '@types/node':
-        specifier: ^24.19.2
+        specifier: ^24.19.4
         version: 24.19.4
       oxfmt:
         specifier: ^0.80.0
