@@ -11,6 +11,18 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.0.6] — 2026-12-17
+
+No change to the report shape, the exit codes or the oracle's behaviour. The
+Open XML SDK stays at 3.5.1.
+
+### Changed
+
+- The package is built and published with current development tooling (pnpm
+  12.29, oxlint 1.98, oxfmt 0.83, TypeScript types for Node 24.19.5) and current
+  CI actions.
+- The oracle's test suite runs on xunit.v3 4.0.4.
+
 ## [0.0.5] — 2026-11-11
 
 No change to the report shape, the exit codes or the oracle's behaviour.
