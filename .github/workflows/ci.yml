@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
-      - uses: commit-check/commit-check-action@15adc23891163b25e861e05966fdbe20366a3067 # v2.28.0
+      - uses: commit-check/commit-check-action@28ec17a92f6f25f8cbfccfb58ddf4ae21ac4dd0a # v2.29.0
         with:
           message: true
           branch: false
